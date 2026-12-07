@@ -1,0 +1,35 @@
+{
+  "_note": "Approximate college calendar used to pre-fill the day type. Holiday dates for festivals move every year; edit this file for your own college.",
+  "terms": [
+    {"name": "Odd semester",  "classes": ["08-04", "11-21"], "mid_term": ["10-06", "10-10"], "end_exams": ["11-24", "12-12"]},
+    {"name": "Even semester", "classes": ["01-05", "04-30"], "mid_term": ["03-09", "03-13"], "end_exams": ["05-04", "05-22"]}
+  ],
+  "vacations": [["12-13", "01-04"], ["05-23", "08-03"]],
+  "holidays": {
+    "2024-12-25": "Christmas",
+    "2025-01-01": "New Year", "2025-01-14": "Makara Sankranti", "2025-01-26": "Republic Day",
+    "2025-02-26": "Maha Shivaratri", "2025-03-31": "Ugadi / Eid", "2025-04-14": "Ambedkar Jayanti",
+    "2025-04-18": "Good Friday", "2025-05-01": "May Day", "2025-08-15": "Independence Day",
+    "2025-08-27": "Ganesh Chaturthi", "2025-09-05": "Onam / Milad-un-Nabi", "2025-10-01": "Ayudha Puja",
+    "2025-10-02": "Gandhi Jayanti", "2025-10-20": "Deepavali", "2025-10-22": "Balipadyami",
+    "2025-11-01": "Kannada Rajyotsava", "2025-12-25": "Christmas",
+    "2026-01-01": "New Year", "2026-01-14": "Makara Sankranti", "2026-01-26": "Republic Day",
+    "2026-02-15": "Maha Shivaratri", "2026-03-19": "Ugadi", "2026-03-20": "Eid-ul-Fitr",
+    "2026-04-03": "Good Friday", "2026-04-14": "Ambedkar Jayanti", "2026-05-01": "May Day",
+    "2026-08-15": "Independence Day", "2026-08-26": "Onam", "2026-09-14": "Ganesh Chaturthi",
+    "2026-10-02": "Gandhi Jayanti", "2026-10-20": "Ayudha Puja", "2026-11-01": "Kannada Rajyotsava",
+    "2026-11-09": "Deepavali", "2026-11-10": "Balipadyami", "2026-12-25": "Christmas",
+    "2027-01-01": "New Year", "2027-01-14": "Makara Sankranti", "2027-01-26": "Republic Day"
+  },
+  "events": {
+    "2025-02-12": "Sports meet", "2025-02-13": "Sports meet",
+    "2025-03-26": "Cultural fest", "2025-03-27": "Cultural fest", "2025-03-28": "Cultural fest",
+    "2025-09-18": "Sports meet", "2025-09-19": "Sports meet",
+    "2025-10-15": "Cultural fest", "2025-10-16": "Cultural fest",
+    "2026-02-11": "Sports meet", "2026-02-12": "Sports meet",
+    "2026-03-25": "Cultural fest", "2026-03-26": "Cultural fest", "2026-03-27": "Cultural fest",
+    "2026-09-17": "Sports meet", "2026-09-18": "Sports meet",
+    "2026-10-14": "Cultural fest", "2026-10-15": "Cultural fest",
+    "2027-02-10": "Sports meet", "2027-02-11": "Sports meet"
+  }
+}

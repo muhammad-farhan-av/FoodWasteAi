@@ -1,0 +1,35 @@
+{
+  "_source": "General guidance based on the WHO 'Five Keys to Safer Food' and common FSSAI hygiene practice. Follow your food-safety officer's instructions where they differ.",
+  "general": [
+    "Keep cooked food hot (above 60 °C) or cold (below 5 °C); do not leave it at room temperature for more than 2 hours.",
+    "Reheat leftovers only once, until steaming hot all the way through."
+  ],
+  "by_risk": {
+    "high": {
+      "label": "High-risk dish",
+      "leftover_rule": "Cool within 1 hour, refrigerate below 5 °C and use within {hours} hours, or discard. Never mix old and new batches.",
+      "donate": "Only donate if it was held hot or cold the whole time and is handed over within 2 hours of cooking."
+    },
+    "medium": {
+      "label": "Medium-risk dish",
+      "leftover_rule": "Refrigerate within 2 hours and use within {hours} hours.",
+      "donate": "Can be donated the same day if it was kept covered and held hot or cold."
+    },
+    "low": {
+      "label": "Low-risk dish",
+      "leftover_rule": "Keep covered; use within {hours} hours. Unused batter or dough can be refrigerated instead of cooked.",
+      "donate": "Suitable for same-day donation when packed hygienically."
+    }
+  },
+  "item_notes": {
+    "Veg Meals": "Cooked rice left warm can grow Bacillus cereus: spread it out to cool fast, never keep it in a warm pot.",
+    "Curd Rice": "Contains dairy: keep chilled during service on hot days.",
+    "Chicken Biryani": "Meat dish: hold above 60 °C during service; do not serve leftovers the next day.",
+    "Veg Biryani": "Rice dish: cool quickly; do not keep in a warm pot after service.",
+    "Fruit Bowl": "Cut fruit spoils fast: cut in small lots and keep chilled."
+  },
+  "hot_day": {
+    "threshold_c": 33,
+    "note": "Hot day: keep dairy and rice dishes chilled or hot-held and cut fruit in smaller lots."
+  }
+}

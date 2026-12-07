@@ -1,0 +1,14 @@
+[
+  {"id": "batch", "when": "batch_items", "tip": "Cook {items} in batches: start with the first-batch quantity and keep prepared batter or dough ready for top-ups.", "why": "These dishes cook in minutes, so a sell-out can be fixed during service instead of being prevented by over-cooking."},
+  {"id": "rain", "when": "rain", "tip": "Rain lowers footfall but lifts hot snacks: move part of the lunch quantity to samosas and puffs.", "why": "Rainy days have the highest share of leftovers in the canteen history."},
+  {"id": "heavy_rain", "when": "heavy_rain", "tip": "Heavy rain: confirm how many hostel and day students are on campus before cooking lunch.", "why": "Turnout can fall by a third on heavy-rain days."},
+  {"id": "holiday", "when": "hostel_day", "tip": "Hostel-only day: run the short menu and take pre-order tokens the evening before.", "why": "On holidays and in vacations the old rule left about half of the cooked food unsold."},
+  {"id": "exam", "when": "exams", "tip": "Exam days: serve more breakfast and snacks but trim lunch, since many students leave after their paper.", "why": "Exam timetables change the meal pattern more than the head count."},
+  {"id": "fest", "when": "event", "tip": "{event}: stock extra snacks and keep a top-up batch ready rather than cooking everything up front.", "why": "Events raise demand, but the size of the rise varies a lot from year to year."},
+  {"id": "uncertain", "when": "wide_band", "tip": "Forecast is uncertain for {items}: cook to the recommended quantity and watch the counter in the first hour.", "why": "A wide forecast band means past days like this one varied a lot."},
+  {"id": "hot", "when": "hot_day", "tip": "Hot day: curd rice and fruit sell faster, biryani and fried snacks slower.", "why": "Temperatures above 33 °C shift demand towards cold dishes."},
+  {"id": "portion", "when": "always", "tip": "Offer a half-plate option for rice meals and let students ask for a second helping.", "why": "Plate waste (food served but not eaten) is cut when portions match appetite."},
+  {"id": "donate", "when": "always", "tip": "Agree a daily pickup with a registered food-recovery group for safe, untouched surplus.", "why": "Surplus that is safe to eat should feed people before it goes to compost."},
+  {"id": "compost", "when": "always", "tip": "Separate plate scrapings and peels for composting or biogas.", "why": "What cannot be eaten should still stay out of landfill."},
+  {"id": "log", "when": "always", "tip": "Log today's actual numbers tonight so tomorrow's forecast can learn from them.", "why": "The agent corrects its own bias from logged days."}
+]

@@ -1,0 +1,35 @@
+[server]
+headless = true
+runOnSave = false
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showSidebarNavigation = true
+
+[theme]
+base = "light"
+primaryColor = "#C8461B"
+backgroundColor = "#FFF8EF"
+secondaryBackgroundColor = "#F4E9DA"
+textColor = "#2B1D14"
+linkColor = "#A63A15"
+borderColor = "#E6D5C0"
+showWidgetBorder = true
+baseRadius = "6px"
+buttonRadius = "999px"
+font = "'DM Sans':https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Fraunces:https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap, Georgia, serif"
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+codeFont = "'JetBrains Mono', monospace"
+chartCategoricalColors = ["#C8461B", "#3E5C76", "#E9A23B", "#7A2E52", "#6E7B2F", "#8C6D5A"]
+
+[theme.sidebar]
+backgroundColor = "#2B1D14"
+secondaryBackgroundColor = "#3A2A1F"
+textColor = "#F4E9DA"
+borderColor = "#4A382B"
+primaryColor = "#E9A23B"
